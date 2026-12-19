@@ -1,5 +1,8 @@
 # Build output
 build/
+linux/steamless-xpad
+linux/unit-test
+linux/live-test
 
 # Loose binaries committed by mistake
 *.exe

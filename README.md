@@ -6,6 +6,8 @@ A lightweight Windows system tray app that lets you use a **Steam Controller** a
 
 When **Steamless Mode** is active, the app disables the controller's built-in keyboard/mouse emulation (lizard mode) and exposes it as a virtual Xbox 360 controller (or PlayStation controller) via [ViGEmBus](https://github.com/nefarius/ViGEmBus), making it compatible with any game that supports the Xbox or PlayStation controller.
 
+> **On Linux?** There is a separate, smaller native version in [`linux/`](linux/README.md).
+
 ## Features
 
 - Supports all connection modes! Puck, wired, and Bluetooth!

@@ -1,0 +1,12 @@
+#!/bin/sh
+# Switch Xbox controller mode on or off and show a desktop notification.
+unit=steamless-xpad.service
+say() { notify-send -i input-gaming "Steam Controller" "$1" 2>/dev/null || echo "$1"; }
+if systemctl --user is-active --quiet "$unit"; then
+    systemctl --user stop "$unit" && say "Xbox mode OFF: back to normal Steam Controller"
+elif systemctl --user start "$unit" && sleep 1 && systemctl --user is-active --quiet "$unit"; then
+    say "Xbox mode ON: games now see an Xbox 360 controller"
+else
+    say "Could not start Xbox mode. See: journalctl --user -u $unit"
+    exit 1
+fi

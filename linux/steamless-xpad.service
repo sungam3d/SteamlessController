@@ -1,0 +1,6 @@
+[Unit]
+Description=Steam Controller as an Xbox 360 controller
+
+[Service]
+ExecStart=%h/.local/bin/steamless-xpad
+ExecStopPost=%h/.local/bin/steamless-xpad --restore
